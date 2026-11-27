@@ -2,4 +2,4 @@
 
 Інтерактивна мапа Праги: 5 пішохідних маршрутів, музеї та галереї, ресторани, кафе й бари.
 
-Відкрити: https://suleimanovadiana2001-stack.github.io/praha-mapa/
+Відкрити: https://suleimanovadiana2001-stack.github.io/Praha-mapa/
