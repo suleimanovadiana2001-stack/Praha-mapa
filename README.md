@@ -1,2 +1,5 @@
-# Praha-mapa
-Prague guide
+# Прага пішки
+
+Інтерактивна мапа Праги: 5 пішохідних маршрутів, музеї та галереї, ресторани, кафе й бари.
+
+Відкрити: https://suleimanovadiana2001-stack.github.io/praha-mapa/
